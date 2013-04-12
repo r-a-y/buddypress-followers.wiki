@@ -1,6 +1,6 @@
 BP Follow comes with a few internal filter switches you can use to enable / disable certain functionality.
 
-To use these swithces, add the snippet in question to your theme's functions.php or [wp-content/plugins/bp-custom.php](http://codex.buddypress.org/developer/customizing/bp-custom-php/).
+To use these switches, add the snippet in question to your theme's functions.php or [wp-content/plugins/bp-custom.php](http://codex.buddypress.org/developer/customizing/bp-custom-php/).
 
 ----
 
