@@ -1,5 +1,6 @@
 ## Pages
 * [[Using custom templates]] - How to override the template bundled with the plugin for use in your WP theme.
+* [[Custom slugs]] - Change the default slugs used in BP Follow to better suit your community.
 * [[Filter switches]] - Enable / disable certain functionality with these code snippets
 * [Tutorial - Add a follow button on a regular WP page](https://github.com/r-a-y/buddypress-followers/wiki/Add-a-follow-button-on-a-regular-WP-page)
 
