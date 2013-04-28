@@ -3,6 +3,7 @@
 * [[Custom slugs]] - Change the default slugs used in BP Follow to better suit your community.
 * [[Filter switches]] - Enable / disable certain functionality with these code snippets
 * [Tutorial - Add a follow button on a regular WP page](https://github.com/r-a-y/buddypress-followers/wiki/Add-a-follow-button-on-a-regular-WP-page)
+* [Tutorial - Create your own follow activity loop](https://github.com/r-a-y/buddypress-followers/wiki/Create-your-own-follow-activity-loop)
 
 ## Getting Involved
 If you want to contribute to BP Follow in any way, feel free to fork and send a pull request or contribute to the wiki.
