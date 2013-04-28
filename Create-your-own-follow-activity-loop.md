@@ -9,6 +9,9 @@ https://buddypress.trac.wordpress.org/browser/tags/1.7/bp-themes/bp-default/acti
 And the theme compatibility layer:
 https://buddypress.trac.wordpress.org/browser/tags/1.7/bp-templates/bp-legacy/buddypress/activity/activity-loop.php
 
+For a full list of parameters you can pass the activity loop, see:
+https://buddypress.trac.wordpress.org/browser/tags/1.7/bp-activity/bp-activity-template.php#L339
+
 ***
 
 However, you'll want to know how to can pass on your following or followers members.
