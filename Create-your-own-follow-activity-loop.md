@@ -11,9 +11,9 @@ https://buddypress.trac.wordpress.org/browser/tags/1.7/bp-templates/bp-legacy/bu
 
 ***
 
-However, you'll want to know how to can pass on your following or followers members.
+However, you'll want to know how you can pass on your following or followers members to the loop.
 
-Pass the user IDs in the activity loop using either `bp_get_following_ids()` or `bp_get_follower_ids()`.
+To do so, pass the `user_id` parameter into the activity loop using either `bp_get_following_ids()` or `bp_get_follower_ids()`.
 
 Like this:
 
