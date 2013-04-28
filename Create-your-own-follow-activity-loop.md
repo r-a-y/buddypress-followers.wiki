@@ -13,11 +13,7 @@ https://buddypress.trac.wordpress.org/browser/tags/1.7/bp-templates/bp-legacy/bu
 
 However, you'll want to know how to can pass on your following or followers members.
 
-You can use the `user_id` parameter in the activity loop so you can show activity items from these members only.
-
-eg.
-
-Instead, pass the user IDs in the activity loop using either `bp_get_following_ids()` or `bp_get_follower_ids()`.
+Pass the user IDs in the activity loop using either `bp_get_following_ids()` or `bp_get_follower_ids()`.
 
 Like this:
 
