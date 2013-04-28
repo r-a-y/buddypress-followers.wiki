@@ -25,5 +25,5 @@ Like this:
 
     // rest of the loop here
 
-For a full list of parameters you can pass the activity loop, see:
+For a full list of parameters you can pass to the activity loop, see:
 https://buddypress.trac.wordpress.org/browser/tags/1.7/bp-activity/bp-activity-template.php#L339
