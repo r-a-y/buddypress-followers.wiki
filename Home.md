@@ -5,5 +5,8 @@
 * [Tutorial - Add a follow button on a regular WP page](https://github.com/r-a-y/buddypress-followers/wiki/Add-a-follow-button-on-a-regular-WP-page)
 * [Tutorial - Create your own follow activity loop](https://github.com/r-a-y/buddypress-followers/wiki/Create-your-own-follow-activity-loop)
 
+## Community-submitted scripts and guides
+* [Script - Convert friends over to followers](https://github.com/r-a-y/buddypress-followers/wiki/Convert-friends-over-to-followers) - by [@jwenerd](https://github.com/jwenerd)
+
 ## Getting Involved
 If you want to contribute to BP Follow in any way, feel free to fork and send a pull request or contribute to the wiki.
