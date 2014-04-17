@@ -8,5 +8,11 @@
 ## Community-submitted scripts and guides
 * [Script - Convert friends over to followers](https://github.com/r-a-y/buddypress-followers/wiki/Convert-friends-over-to-followers) - by [@jwenerd](https://github.com/jwenerd)
 
+## Translations
+BP Follow has been translated into the following languages by these awesome people:
+
+* Brazilian Portuguese - [@espellcaste](https://github.com/espellcaste)
+* German - [@RugWarrior](https://github.com/RugWarrior)
+
 ## Getting Involved
 If you want to contribute to BP Follow in any way, feel free to fork and send a pull request or contribute to the wiki.
