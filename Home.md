@@ -4,6 +4,7 @@
 * [[Filter switches]] - Enable / disable certain functionality with these code snippets
 * [Tutorial - Add a follow button on a regular WP page](https://github.com/r-a-y/buddypress-followers/wiki/Add-a-follow-button-on-a-regular-WP-page)
 * [Tutorial - Create your own follow activity loop](https://github.com/r-a-y/buddypress-followers/wiki/Create-your-own-follow-activity-loop)
+* [Tutorial - Get the following or followers count for a user](https://github.com/r-a-y/buddypress-followers/wiki/Get-the-following-or-followers-count-for-a-user)
 
 ## Community-submitted scripts and guides
 * [Script - Convert friends over to followers](https://github.com/r-a-y/buddypress-followers/wiki/Convert-friends-over-to-followers) - by [@jwenerd](https://github.com/jwenerd)
