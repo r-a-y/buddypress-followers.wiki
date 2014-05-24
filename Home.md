@@ -14,6 +14,7 @@ BP Follow has been translated into the following languages by these awesome peop
 
 * Brazilian Portuguese - [@espellcaste](https://github.com/espellcaste)
 * German - [@RugWarrior](https://github.com/RugWarrior)
+* Spanish - [@saik003](https://github.com/saik003)
 
 ## Getting Involved
 If you want to contribute to BP Follow in any way, feel free to fork and send a pull request or contribute to the wiki.
