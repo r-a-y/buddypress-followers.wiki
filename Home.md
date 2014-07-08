@@ -14,6 +14,7 @@
 BP Follow has been translated into the following languages by these awesome people:
 
 * Brazilian Portuguese - [@espellcaste](https://github.com/espellcaste)
+* French - [lauranshow](https://profiles.wordpress.org/lauranshow) (wordpress.org)
 * German - [@RugWarrior](https://github.com/RugWarrior)
 * Spanish - [@saik003](https://github.com/saik003)
 
