@@ -7,6 +7,10 @@
 * [Tutorial - Create your own follow activity loop](https://github.com/r-a-y/buddypress-followers/wiki/Create-your-own-follow-activity-loop)
 * [Tutorial - Get the following or followers count for a user](https://github.com/r-a-y/buddypress-followers/wiki/Get-the-following-or-followers-count-for-a-user)
 
+## Addons
+* [BP Private Messages For Followers Only](https://github.com/r-a-y/bp-pms-for-followers) - Allow members to send private messages only if the recipient is following them.
+* [BP Working Papers](https://github.com/christianwach/bp-working-papers) - A plugin that creates a relationship between BuddyPress Groups and WordPress Sites for the purpose of peer reviewing Working Papers.  Includes support for following working paper sites using the BP Follow Blogs module.
+
 ## Community-submitted scripts and guides
 * [Script - Convert friends over to followers](https://github.com/r-a-y/buddypress-followers/wiki/Convert-friends-over-to-followers) - by [@jwenerd](https://github.com/jwenerd)
 
