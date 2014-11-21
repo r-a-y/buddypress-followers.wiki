@@ -10,9 +10,9 @@
 ## Addons
 * [BP Private Messages For Followers Only](https://github.com/r-a-y/bp-pms-for-followers) - Allow members to send private messages only if the recipient is following them.
 * [BP Working Papers](https://github.com/christianwach/bp-working-papers) - A plugin that creates a relationship between BuddyPress Groups and WordPress Sites for the purpose of peer reviewing Working Papers.  Includes support for following working paper sites using the BP Follow Blogs module.
-* [myCRED BP Follow integration](http://mycred.me/code-snippets/custom-hook-bp-follow/) - Code snippet to integrate BP Follow with the [myCRED](https://wordpress.org/plugins/mycred/) plugin.  When a user is followed, this adds points to both parties.
 
 ## Community-submitted scripts and guides
+* [myCRED BP Follow integration](http://mycred.me/code-snippets/custom-hook-bp-follow/) - Code snippet to integrate BP Follow with the [myCRED](https://wordpress.org/plugins/mycred/) plugin.  When a user is followed, this adds points to both parties.
 * [Script - Convert friends over to followers](https://github.com/r-a-y/buddypress-followers/wiki/Convert-friends-over-to-followers) - by [@jwenerd](https://github.com/jwenerd)
 
 ## Translations
