@@ -13,6 +13,7 @@
 
 ## Community-submitted scripts and guides
 * [myCRED BP Follow integration](http://mycred.me/code-snippets/custom-hook-bp-follow/) - Code snippet to integrate BP Follow with the [myCRED](https://wordpress.org/plugins/mycred/) plugin.  When a user is followed, this adds points to both parties.
+* [Email notification for new posts sent to people following the post author](https://github.com/r-a-y/buddypress-followers/issues/68) - by [@colabsadmin](https://github.com/colabsadmin)
 * [Script - Convert friends over to followers](https://github.com/r-a-y/buddypress-followers/wiki/Convert-friends-over-to-followers) - by [@jwenerd](https://github.com/jwenerd)
 
 ## Translations
