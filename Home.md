@@ -19,7 +19,7 @@
 ## Translations
 BP Follow has been translated into the following languages by these awesome people:
 
-* Brazilian Portuguese - [@espellcaste](https://github.com/espellcaste)
+* Brazilian Portuguese - [@renatonascalves](https://github.com/renatonascalves)
 * French - [@lauranshow](https://github.com/lauranshow) / [@privaloops](https://github.com/privaloops)
 * German - [@RugWarrior](https://github.com/RugWarrior)
 * Spanish - [@saik003](https://github.com/saik003)
