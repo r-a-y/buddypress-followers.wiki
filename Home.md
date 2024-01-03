@@ -6,6 +6,7 @@
 * [Tutorial - Add a follow button on a regular WP page](https://github.com/r-a-y/buddypress-followers/wiki/Add-a-follow-button-on-a-regular-WP-page)
 * [Tutorial - Create your own follow activity loop](https://github.com/r-a-y/buddypress-followers/wiki/Create-your-own-follow-activity-loop)
 * [Tutorial - Get the following or followers count for a user](https://github.com/r-a-y/buddypress-followers/wiki/Get-the-following-or-followers-count-for-a-user)
+* [Tutorial - Add (My Followers) profile visibility option to buddypress](https://github.com/r-a-y/buddypress-followers/wiki/Add-(My-Followers)-profile-visibility-option)
 
 ## Addons
 * [BP Private Messages For Followers Only](https://github.com/r-a-y/bp-pms-for-followers) - Allow members to send private messages only if the recipient is following them.
